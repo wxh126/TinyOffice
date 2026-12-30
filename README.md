@@ -52,6 +52,7 @@ Windows 64 位　·　简体中文　·　单人离线　·　v1.2.0 茶歇事�
 
 - 默认存档在 `%APPDATA%\TinyOffice\Chapter1`。有三个剧情档，设置共用。
 - 此 ZIP 包含 `先读我.txt`、`路线手册（含剧透）.txt` 和 `人偶阵列室.cmd`；包内说明提及的 `本地存档启动.cmd`、`纸翼邮差说明.txt` 和 `licenses` 目录未包含在此 ZIP 中。
+- `人偶阵列室.cmd` 仍指向 `Office.exe`。要使用它，请先将解压后的游戏 EXE 重命名为 `Office.exe`。
 
 </details>
 
