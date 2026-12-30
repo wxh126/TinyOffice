@@ -13,7 +13,7 @@ Windows 64 位　·　简体中文　·　单人离线　·　v1.2.0 茶歇事�
 
 ## 下载与启动
 
-1. 打开仓库的 **Releases**，在 **v1.2.0 → Assets** 下载 **`TinyOffice-v1.2.0-Windows-x64.zip`**，约 534 MiB。自动生成的 `Source code` 压缩包只含本页和图片。
+1. 打开仓库的 **Releases**，在 **v1.2.0 → Assets** 下载 Windows 完整 ZIP，约 534 MiB。自动生成的 `Source code` 压缩包只含本页和图片。
 2. 将整个 ZIP 解压到可写的文件夹，双击 **`Office.exe`**。游戏已内置 27 首配乐，无需另下音乐包。
 3. 选择空白存档。踩住待办框边的黄色纸角，按住 `C` 从纸缝里钻出去。第一站是青色书脊。
 
@@ -54,23 +54,6 @@ Windows 64 位　·　简体中文　·　单人离线　·　v1.2.0 茶歇事�
 - 如需把进度保存在游戏目录，用 `本地存档启动.cmd`。首次会复制已有进度，以后与默认存档独立。请固定使用同一入口，更新前备份 `OfficeLocal`。
 - 双击 `人偶陈列室.cmd` 可直接看七位角色、切换动作和拍照。这里不会推进剧情。
 - `先读我.txt` 和 `纸翼邮差说明.txt` 随包提供。`路线手册（含剧透）.txt` 写有解谜答案和结局条件。
-
-</details>
-
-<details>
-<summary>核对下载文件的 SHA-256</summary>
-
-在下载目录打开 PowerShell，运行
-
-```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\TinyOffice-v1.2.0-Windows-x64.zip'
-```
-
-v1.2.0 的 ZIP 校验值如下，比较时忽略字母大小写。
-
-```text
-95aaba18dc196bbbc0c58af983f38e0f04b869c7be82cf4b87c10f9a5fdf5111
-```
 
 </details>
 
